@@ -4,7 +4,8 @@ export function Footer() {
         <div className='flex flex-col items-center justify-center'>
             <p className='text-center'>
                 crafted by <b>Abhishek</b>
-                <div >© {new Date().getFullYear()}. All rights reserved.</div>
+                <br />
+                <span >© {new Date().getFullYear()}. All rights reserved.</span>
             </p>
         </div>
     </div>

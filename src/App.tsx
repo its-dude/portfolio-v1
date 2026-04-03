@@ -13,7 +13,7 @@ function App() {
               <div className="w-32 text-center max-w-md aspect-square flex items-center justify-center my-2"><img className='w-full h-full object-cover rounded-full' src="https://avatars.githubusercontent.com/u/167612944" alt="profile" /></div>
               <h2 className='text-3xl'>Abhishek Mishra</h2>
               <div className='flex gap-1 items-center'>
-                <a className='text-sm text-gray-500' href="https://https://x.com/it_sDude404">@it_sDude404</a>
+                <a className='text-sm text-gray-500' href="https://x.com/it_sDude404">@it_sDude404</a>
                 <svg className='w-7 h-8' viewBox="0 0 24 24" role="img" fill="#1D9BF0" data-testid="icon-verified"><g><path d="M22.25 12c0-1.43-.88-2.67-2.19-3.34.46-1.39.2-2.9-.81-3.91s-2.52-1.27-3.91-.81c-.66-1.31-1.91-2.19-3.34-2.19s-2.67.88-3.33 2.19c-1.4-.46-2.91-.2-3.92.81s-1.26 2.52-.8 3.91c-1.31.67-2.2 1.91-2.2 3.34s.89 2.67 2.2 3.34c-.46 1.39-.21 2.9.8 3.91s2.52 1.26 3.91.81c.67 1.31 1.91 2.19 3.34 2.19s2.68-.88 3.34-2.19c1.39.45 2.9.2 3.91-.81s1.27-2.52.81-3.91c1.31-.67 2.19-1.91 2.19-3.34zm-11.71 4.2L6.8 12.46l1.41-1.42 2.26 2.26 4.8-5.23 1.47 1.36-6.2 6.77z"></path></g></svg>
               </div>
               <div className='flex flex-col gap-y-2 my-2 mb-6 text-lg'>
@@ -33,7 +33,7 @@ function App() {
                   </svg>
                   <span>LinkedIn</span>
                 </a>
-                <a className='inline-flex items-center gap-1' href="https://x.com/it-sDude404" target='_blank'>
+                <a className='inline-flex items-center gap-1' href="https://x.com/it_sDude404" target='_blank'>
                   <svg className='w-7 h-8' xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="100" height="100" viewBox="0 0 50 50">
                     <path d="M 11 4 C 7.134 4 4 7.134 4 11 L 4 39 C 4 42.866 7.134 46 11 46 L 39 46 C 42.866 46 46 42.866 46 39 L 46 11 C 46 7.134 42.866 4 39 4 L 11 4 z M 13.085938 13 L 21.023438 13 L 26.660156 21.009766 L 33.5 13 L 36 13 L 27.789062 22.613281 L 37.914062 37 L 29.978516 37 L 23.4375 27.707031 L 15.5 37 L 13 37 L 22.308594 26.103516 L 13.085938 13 z M 16.914062 15 L 31.021484 35 L 34.085938 35 L 19.978516 15 L 16.914062 15 z"></path>
                   </svg>
